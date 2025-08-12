@@ -1,0 +1,26 @@
+<annotation>
+	<folder>dataset</folder>
+	<filename>gettyimages-1438644010-612x612.jpg</filename>
+	<path>C:\Users\abhij\Downloads\dataset\gettyimages-1438644010-612x612.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>612</width>
+		<height>440</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>damaged</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>119</xmin>
+			<ymin>21</ymin>
+			<xmax>514</xmax>
+			<ymax>412</ymax>
+		</bndbox>
+	</object>
+</annotation>

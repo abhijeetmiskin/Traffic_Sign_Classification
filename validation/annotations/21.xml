@@ -1,0 +1,26 @@
+<annotation>
+	<folder>dataset</folder>
+	<filename>21.jpeg</filename>
+	<path>C:\signsclassification\dataset\21.jpeg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>275</width>
+		<height>183</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>damaged</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>70</xmin>
+			<ymin>3</ymin>
+			<xmax>202</xmax>
+			<ymax>157</ymax>
+		</bndbox>
+	</object>
+</annotation>

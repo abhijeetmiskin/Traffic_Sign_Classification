@@ -1,0 +1,16 @@
+# my_84_sign_data.yaml (You can name this file whatever you like)
+
+# Path to your training images folder
+train: C:/signsclassification/train/images
+
+# Path to your validation images folder
+val: C:/signsclassification/validation/images
+
+# Path to your test images folder (used for final evaluation after training)
+test: C:/signsclassification/test/images
+
+# Number of classes in your dataset
+nc: 2
+
+# List of class names in the EXACT SAME ORDER as defined in your convert_annotations.py script's CLASSES list
+names: ['normal', 'damaged']
