@@ -1,4 +1,4 @@
-Traffic Sign Object Detection
+**Traffic Sign Object Detection**
 
 Project Overview
 
@@ -68,11 +68,3 @@ signsclassification/
 ├── split_dataset.py
 └── README.md
 
-Contributing
-We welcome contributions! Please feel free to open issues or submit pull requests.
-
-License
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-Contact
-Abhijeet Raj - abhijeetraj@example.com
